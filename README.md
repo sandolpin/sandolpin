@@ -40,6 +40,15 @@
 <img src="./assets/sdlrc.jpg" alt="詳細はリンクへ" width="100%"/>
 
 </td>
+<td width="50%" valign="top">
+
+**[xivpin](https://github.com/sandolpin/xivpin)**
+
+さがしにいこう、あなたの『すき』を。
+
+<img src="./assets/gallery.jpg" alt="詳細はリンクへ" width="100%"/>
+
+</td>
 
 </tr>
 </table>
