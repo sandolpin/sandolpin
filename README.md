@@ -48,7 +48,7 @@
 
 さがしにいこう、あなたの『すき』を。
 
-<img src="./assets/xivpin2.jpg" alt="詳細はリンクへ" width="100%"/>
+<img src="./assets/xivpin5.jpg" alt="詳細はリンクへ" width="100%"/>
 
 </td>
 
