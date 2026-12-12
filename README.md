@@ -60,7 +60,7 @@
 
 いろんな情報を一目で。
 
-<img src="./assets/sdlrc.jpg" alt="詳細はリンクへ" width="100%"/>
+<img src=".assets/730598526-47fde28f-ac17-416e-ab92-4c84e6e771ab.jpg" alt="詳細はリンクへ" width="100%"/>
 
 </td>
 </tr?
@@ -72,6 +72,7 @@
 準備中
 
 ---
+
 
 ### ビジターカウント
 ![Visitor Count](https://komarev.com/ghpvc/?username=sandolpin&label=Visitor+Count&color=58A6FF&style=for-the-badge)
