@@ -53,6 +53,17 @@
 </td>
 
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[置時計](https://github.com/sandolpin/clock)**
+
+いろんな情報を一目で。
+
+<img src="./assets/sdlrc.jpg" alt="詳細はリンクへ" width="100%"/>
+
+</td>
+</tr?
 </table>
 
 ほかのアプリははリポジトリから
