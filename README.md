@@ -63,7 +63,7 @@
 <img src=".assets/730598526-47fde28f-ac17-416e-ab92-4c84e6e771ab.jpg" alt="詳細はリンクへ" width="100%"/>
 
 </td>
-</tr?
+</tr>
 </table>
 
 ほかのアプリははリポジトリから
